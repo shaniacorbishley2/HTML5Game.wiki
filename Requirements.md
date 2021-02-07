@@ -1,4 +1,4 @@
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+|   Number    |   User story title   |   Description   |   Priority   |
+| ----------- | -------------------- |
+| Header      | Title                |
+| Paragraph   | Text                 |
