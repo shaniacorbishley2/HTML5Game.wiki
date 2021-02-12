@@ -3,7 +3,7 @@ Phase 1 development user stories
 |     User story title    |     Description                                                                                   |     Priority     |
 |-------------------------|---------------------------------------------------------------------------------------------------|------------------|
 |     Main menu           |     As a player I want to be able to load the game by   selecting an option from the main menu    |     Must have    |
-|     Username            |     As a player I want to be able to have a username   associated with my player                  |     Must have    |
+|     Username            |     As a player I want to be able to have type a name which will be associated with my player     |     Must have    |
 |     Settings            |     As a player I want to be able to change the game   settings, which includes …. …. …           |     Must have    |
 |     Multiplayer         |     As a player I want to be able to join a multiplayer   game against other people               |     Must have    |
 |     Multiplayer         |     As a player I want to be able to invite people to a   game via a QR code/URL                  |     Must have    |
