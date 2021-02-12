@@ -1,3 +1,5 @@
+Phase 1 development 
+
 |     User story title    |     Description                                                                                   |     Priority     |
 |-------------------------|---------------------------------------------------------------------------------------------------|------------------|
 |     Main menu           |     As a player I want to be able to load the game by   selecting an option from the main menu    |     Must have    |
