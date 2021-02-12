@@ -1,4 +1,4 @@
-Phase 1 development 
+Phase 1 development user stories
 
 |     User story title    |     Description                                                                                   |     Priority     |
 |-------------------------|---------------------------------------------------------------------------------------------------|------------------|
