@@ -17,7 +17,5 @@
 |     Enermies           |     As a player I want to be able to dodge enermies in order to survive the game                                                         |     Must have    |
 |     Health            |     As a player I want to be able to view my players health                                                                       |     Must have    |
 |     Collectables            | As a player I want to be able to pick up collectables that increase my health  |     Must have    |
-|     Multiplayer         |     As a player I want to be able to join a multiplayer   game against other people                                                                    |     Must have    |
-|     Multiplayer         |     As a player I want to be able to invite people to a   game via a QR code/URL                                                                       |     Must have    |
-|     Functionality       |     As a player I must be able to move up, left, right                                                           |     Must have    |
-|     Functionality       |     As a player I must be able to jump by pressing up                                                                                          |     Must have    |
+|     Multiplayer         |     As a player I want to be able play with players online                                                                    |     Desirable   |
+|     End scene       |     As a player I want to be able to see an end of game screen                                                           |     Desirable    |
