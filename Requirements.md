@@ -17,5 +17,6 @@
 |     Enermies           |     As a player I want to be able to dodge enermies in order to survive the game                                                         |     Must have    |
 |     Health            |     As a player I want to be able to view my players health                                                                       |     Must have    |
 |     Collectables            | As a player I want to be able to pick up collectables that increase my health  |     Must have    |
+|     Game timer         |     As a player I want to be to see a timer for when the game starts and ends                                                                    |     Must have   |
 |     Multiplayer         |     As a player I want to be able play with players online                                                                    |     Desirable   |
 |     End scene       |     As a player I want to be able to see an end of game screen                                                           |     Desirable    |
